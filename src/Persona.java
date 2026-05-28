@@ -8,7 +8,7 @@
  * @author LENOVO
  */
 public class Persona {
-  
+  // Ejercicio 1 - Uso de super Persona y Empleado
     protected String nombre;
     protected int edad;
 
